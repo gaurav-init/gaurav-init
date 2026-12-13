@@ -128,20 +128,6 @@ Full outbound pipeline: buying signals → lead scraper → verified emails → 
 
 </td>
 <td width="50%">
-
-<h3 align="center"><a href="https://github.com/turnix-co/dbltap-client">DBLTap</a></h3>
-<p align="center"><strong>Social Recommendation Mobile App</strong></p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Platform-iOS%20%2B%20Android-3b82f6?style=for-the-badge&labelColor=0d1117" />
-</p>
-
-Social app where users share and discover recommendations with friends. Built friend graphs, real-time chat, personalised recommendation feeds, and onboarding flows. Magic Link + OTP + Google OAuth passwordless auth.
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb&theme=dark" height="30" />
-</p>
-
 </td>
 </tr>
 <tr>
