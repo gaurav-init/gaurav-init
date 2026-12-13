@@ -154,14 +154,13 @@ Fixed the type signatures, patched the two call sites in `routes/crud-org.ts`, f
 <tr>
 <td>
 
-### <a href="https://github.com/shashiKundur1/Brolly/pull/30">Brolly&nbsp;#30</a> · <a href="https://github.com/shashiKundur1/Brolly/pull/31">#31</a> &nbsp;<img src="https://img.shields.io/badge/MERGED-22c55e?style=flat-square&labelColor=0d1117" />
+### <a href="https://github.com/strapi/design-system/pull/2044">strapi/design-system&nbsp;#2044</a> &nbsp;<img src="https://img.shields.io/badge/MERGED-22c55e?style=flat-square&labelColor=0d1117" />&nbsp;<img src="https://img.shields.io/badge/60k%2B-Stars-f59e0b?style=flat-square&labelColor=0d1117" />
 
-**Design-pattern fixes in an LLM insurance proxy**
+**feat(primitives): add modal prop to Combobox Root**
 
-Brolly routes LLM calls through Mesh API with cost-cascade routing and mid-session failover.
+Strapi's design system ships the UI primitives used across all Strapi products and community plugins. `Combobox.Root` was missing the `modal` prop that Radix UI's Popover and Select expose — without it, developers couldn't control whether the combobox should aria-hide the rest of the page when open (critical for modal dialog contexts).
 
-- **#30** — Shared-mutable-state bug: `DEFAULT_PRICE` returned by reference, so any caller mutating it poisoned every subsequent request. Fixed with defensive copy per call.
-- **#31** — Hardened the usage summarizer against events with invalid timestamps. Skip instead of crash. Defensive-filter at the boundary.
+Added the `modal` prop (default `true` for backward compatibility) to `Combobox.Root` in the primitives package, wiring up the same `aria-hide` accessibility behavior that Radix UI provides on its overlays. Closes #1032.
 
 </td>
 </tr>
