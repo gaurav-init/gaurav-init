@@ -128,10 +128,6 @@ Full outbound pipeline: buying signals → lead scraper → verified emails → 
 
 </td>
 <td width="50%">
-</td>
-</tr>
-<tr>
-<td width="50%">
 
 <h3 align="center"><a href="https://github.com/turnix-co/turnix-voice-engine">Turnix Voice Engine</a></h3>
 <p align="center"><strong>Self-Hosted Real-Time Voice AI</strong></p>
@@ -147,8 +143,6 @@ Production phone calling engine with real-time voice AI. Handles outbound call o
 <img src="https://skillicons.dev/icons?i=nextjs,bun,docker&theme=dark" height="30" />
 </p>
 
-</td>
-<td width="50%">
 </td>
 </tr>
 </table>
