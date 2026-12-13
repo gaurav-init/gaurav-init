@@ -109,6 +109,62 @@ All-in-one education platform for Australian schools. Built E2E encrypted messag
 
 </td>
 </tr>
+<tr>
+<td width="50%">
+
+<h3 align="center"><a href="https://github.com/turnix-co/Campaign-platform">Campaign Platform</a></h3>
+<p align="center"><strong>End-to-End Cold Email Automation</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Pipeline-Lead%20to%20Sent-22c55e?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/AI-DeepSeek%20%2B%20Embeddings-a855f7?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+Full outbound pipeline: buying signals → lead scraper → verified emails → AI-generated first-touch emails (DeepSeek + graph retrieval over seller KB) → sequencer → sent. Emails follow a strict structure framework — 80–130 words, grade 4.5 reading level.
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nextjs,ts,bun&theme=dark" height="30" />
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center"><a href="https://github.com/turnix-co/dbltap-client">DBLTap</a></h3>
+<p align="center"><strong>Social Recommendation Mobile App</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Platform-iOS%20%2B%20Android-3b82f6?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+Social app where users share and discover recommendations with friends. Built friend graphs, real-time chat, personalised recommendation feeds, and onboarding flows. Magic Link + OTP + Google OAuth passwordless auth.
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb&theme=dark" height="30" />
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3 align="center"><a href="https://github.com/turnix-co/turnix-voice-engine">Turnix Voice Engine</a></h3>
+<p align="center"><strong>Self-Hosted Real-Time Voice AI</strong></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Latency-Real--Time-f59e0b?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Deploy-Self--Hosted-ec4899?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+Production phone calling engine with real-time voice AI. Handles outbound call orchestration, live transcription, and AI response generation. Dockerized for self-hosted deployment.
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nextjs,bun,docker&theme=dark" height="30" />
+</p>
+
+</td>
+<td width="50%">
+</td>
+</tr>
 </table>
 
 <details>
